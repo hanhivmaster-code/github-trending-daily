@@ -1,0 +1,35 @@
+name: Scrape GitHub Trending
+
+on:
+  schedule:
+    # 01:20 UTC = 8:20 sang gio Viet Nam; lan 2 du phong neu lan 1 bi tre/loi
+    - cron: "20 1 * * *"
+    - cron: "5 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trending
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scrape
+        run: python scripts/scrape_trending.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "Khong co thay doi"; exit 0; fi
+          git commit -m "Trending $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
