@@ -14,10 +14,18 @@ notes.json:
 import datetime as dt
 import html
 import json
+import os
 import sys
 import urllib.request
 
 RAW = "https://raw.githubusercontent.com/hanhivmaster-code/github-trending-daily/main/data"
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+
+
+def load(path):
+    # Luon doc UTF-8: tren Windows open() mac dinh dung cp1252 va hong tieng Viet
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
 
 
 def E(s):
@@ -26,13 +34,17 @@ def E(s):
 
 def history(latest_path, days=7):
     """Tap repo da xuat hien tren Trending trong `days` ngay truoc ngay cua latest."""
-    d0 = dt.date.fromisoformat(json.load(open(latest_path))["date"])
+    d0 = dt.date.fromisoformat(load(latest_path)["date"])
     seen = {}
     for i in range(1, days + 1):
         d = d0 - dt.timedelta(days=i)
+        local = os.path.join(DATA, str(d.year), f"{d.isoformat()}.json")
         try:
-            with urllib.request.urlopen(f"{RAW}/{d.year}/{d.isoformat()}.json", timeout=20) as r:
-                data = json.load(r)
+            if os.path.exists(local):  # uu tien ban co san tren may
+                data = load(local)
+            else:
+                with urllib.request.urlopen(f"{RAW}/{d.year}/{d.isoformat()}.json", timeout=20) as r:
+                    data = json.load(r)
         except Exception:
             continue
         for lst in data["lists"].values():
@@ -62,25 +74,29 @@ def render(data, notes, seen):
             continue
         n = info.get(x["full_name"], {})
         v = p.get("verdict", "")
+        # Tach phan tu tuy chon ra bien rieng: f-string long nhau cung dau nhay chi chay tu Python 3.12
+        verdict = '<span class="verdict %s">%s</span>' % (V_CLS.get(v, "v3"), E(v)) if v else ""
+        how = '<p class="how"><b>Cách bắt đầu:</b> %s</p>' % E(p["how"]) if p.get("how") else ""
         cards.append(
             f'<article class="card"><div class="top"><span class="rank">{i}</span>'
             f'<a href="{E(x["url"])}">{E(x["full_name"])}</a>{new(x["full_name"])}'
-            f'{f"<span class=\"verdict {V_CLS.get(v, "v3")}\">{E(v)}</span>" if v else ""}</div>'
+            f'{verdict}</div>'
             f'<p class="desc">{E(n.get("vi") or x["description"])}</p>'
             f'<p class="use"><b>Áp dụng:</b> {E(p.get("use_case", ""))}</p>'
-            f'{f"<p class=\"how\"><b>Cách bắt đầu:</b> {E(p["how"])}</p>" if p.get("how") else ""}'
+            f'{how}'
             f'<div class="meta"><span>★ {x["stars"]:,}</span><span>+{x["stars_period"]:,} sao</span>'
             f'<span>{E(x["language"] or "—")}</span></div></article>')
 
     def row(x):
         n = info.get(x["full_name"], {})
         fit = n.get("fit", "")
+        fit_html = '<span class="fit %s">%s</span>' % (FIT_CLS.get(fit, "f3"), E(fit)) if fit else ""
+        why_html = '<div class="why">%s</div>' % E(n["why"]) if n.get("why") else ""
         return (f'<tr><td class="n">{x["rank"]}</td>'
                 f'<td class="name"><a href="{E(x["url"])}">{E(x["full_name"])}</a> {new(x["full_name"])}</td>'
                 f'<td>{E(n.get("vi") or x["description"])}</td>'
                 f'<td class="n">+{x["stars_period"]:,}</td><td class="n">{x["stars"]:,}</td><td>{E(x["language"] or "—")}</td>'
-                f'<td>{f"<span class=\"fit {FIT_CLS.get(fit, "f3")}\">{E(fit)}</span>" if fit else ""}'
-                f'{f"<div class=\"why\">{E(n["why"])}</div>" if n.get("why") else ""}</td></tr>')
+                f'<td>{fit_html}{why_html}</td></tr>')
 
     head = ('<thead><tr><th class="n">#</th><th>Repo</th><th>Mô tả</th><th class="n">Sao mới</th>'
             '<th class="n">Tổng sao</th><th>Ngôn ngữ</th><th>Phù hợp ecom</th></tr></thead>')
@@ -154,10 +170,11 @@ footer{{color:var(--mut);font-size:13px;padding:40px 0}}
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows: tranh UnicodeEncodeError khi ghi ra file
     if sys.argv[1] == "history":
         json.dump(history(sys.argv[2]), sys.stdout)
     elif sys.argv[1] == "render":
-        data = json.load(open(sys.argv[2]))
-        notes = json.load(open(sys.argv[3])) if len(sys.argv) > 3 else {}
-        seen = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}
+        data = load(sys.argv[2])
+        notes = load(sys.argv[3]) if len(sys.argv) > 3 else {}
+        seen = load(sys.argv[4]) if len(sys.argv) > 4 else {}
         sys.stdout.write(render(data, notes, seen))

@@ -1,0 +1,40 @@
+{
+ "headline": "Agent đọc cả internet, dựng video bằng code và cào API từ web",
+ "summary": "Hôm nay Trending nghiêng hẳn về công cụ cho AI agent. Với ecom, đáng chú ý nhất là nhóm thu thập dữ liệu thị trường (Agent-Reach, reverse-api-engineer), nhóm làm video quảng cáo bằng code (hyperframes, cinetic) và MinerU để biến catalog PDF của nhà cung cấp thành dữ liệu. Phần lớn còn lại là hạ tầng cho lập trình viên.",
+ "repos": {
+  "Thysrael/Horizon": {"vi": "Radar tin tức cá nhân bằng AI: gom và lọc tin theo chủ đề bạn quan tâm.", "fit": "Trung bình", "why": "Theo dõi tin ngành, đối thủ, xu hướng sản phẩm mỗi sáng mà không phải lướt nhiều nguồn."},
+  "0x0funky/agent-sprite-forge": {"vi": "Bộ skill cho agent vẽ nhân vật, bản đồ 2D và cả game chơi trên trình duyệt.", "fit": "Thấp", "why": "Chủ yếu cho game; có thể tham khảo làm mascot pixel nhưng không phải nhu cầu chính."},
+  "Panniantong/Agent-Reach": {"vi": "Cho AI agent đọc và tìm kiếm Twitter, Reddit, YouTube, Xiaohongshu… qua một CLI, không tốn phí API.", "fit": "Cao", "why": "Nghiên cứu thị trường: gom bình luận khách hàng, ý tưởng sản phẩm, góc quảng cáo đang chạy trên mạng xã hội."},
+  "sergebulaev/linkedin-skills": {"vi": "12 skill cho Claude Code/Codex viết bài và bình luận LinkedIn nghe tự nhiên.", "fit": "Thấp", "why": "Hợp B2B; bán lẻ online tại thị trường US ít dùng LinkedIn để ra đơn."},
+  "google/or-tools": {"vi": "Bộ công cụ tối ưu hóa của Google (lập lịch, định tuyến, xếp hàng).", "fit": "Thấp", "why": "Chỉ cần khi tối ưu kho vận/đơn hàng quy mô lớn và có lập trình viên."},
+  "opendatalab/MinerU": {"vi": "Chuyển PDF, file Office phức tạp thành Markdown/JSON cho AI xử lý.", "fit": "Trung bình", "why": "Đọc catalog, bảng giá, bảng size của nhà cung cấp/xưởng in thành dữ liệu để nhập hàng loạt."},
+  "google-gemini/demolab": {"vi": "Prompt, skill và script Google dùng để làm các demo của Gemini.", "fit": "Thấp", "why": "Tài liệu tham khảo cách viết prompt; không dùng trực tiếp cho bán hàng."},
+  "openai/whisper": {"vi": "Mô hình nhận dạng giọng nói của OpenAI, chạy được trên máy.", "fit": "Trung bình", "why": "Tách phụ đề từ video UGC/quảng cáo đối thủ để phân tích kịch bản và gắn caption."},
+  "yushui2022/Moltskin-Browser": {"vi": "Trình duyệt giả vân tay (anti-detect) nhiều profile cho AI agent.", "fit": "Thấp", "why": "Dùng để chạy nhiều tài khoản quảng cáo/sàn dễ vi phạm chính sách nền tảng và bị khóa; không khuyến nghị."},
+  "HeyPuter/everything": {"vi": "Dự án viết lại và mở mã nguồn nhiều phần mềm phổ biến từ đầu.", "fit": "Thấp", "why": "Thuần kỹ thuật, chưa có ứng dụng cho ecom."},
+  "agegr/pi-web": {"vi": "Giao diện web cho coding agent pi.", "fit": "Thấp", "why": "Công cụ cho lập trình viên."},
+  "lusor-ai/lusor": {"vi": "Thuê iPhone/Android thật trên cloud để agent điều khiển hàng loạt.", "fit": "Thấp", "why": "Có thể dùng để kiểm thử app/trang trên điện thoại thật, nhưng chi phí và độ phức tạp cao."},
+  "NVIDIA/warp": {"vi": "Framework Python mô phỏng và học máy tăng tốc bằng GPU.", "fit": "Thấp", "why": "Nghiên cứu kỹ thuật, không liên quan ecom."},
+  "kalil0321/reverse-api-engineer": {"vi": "Biến bất kỳ website nào thành API client có kiểu, làm cùng Claude Code/Codex.", "fit": "Cao", "why": "Lấy dữ liệu sản phẩm, giá, đánh giá từ các shop/sàn để theo dõi đối thủ; nhớ tôn trọng điều khoản của trang."},
+  "nextlevelbuilder/ui-ux-pro-max-skill": {"vi": "Skill AI cung cấp kiến thức thiết kế UI/UX chuyên nghiệp.", "fit": "Trung bình", "why": "Giúp agent dựng landing page, trang sản phẩm trông chuyên nghiệp hơn."},
+  "heygen-com/hyperframes": {"vi": "Trình dựng video AI mã nguồn mở của HeyGen: viết HTML, xuất MP4, điều khiển bằng Claude Code.", "fit": "Cao", "why": "Dựng hàng loạt video quảng cáo sản phẩm từ template, đổi sản phẩm/giá/hook nhanh để test."},
+  "Leonxlnx/cinetic": {"vi": "Làm phim ra mắt sản phẩm và motion design bằng code, do coding agent đạo diễn.", "fit": "Cao", "why": "Video giới thiệu sản phẩm, banner động cho ads mà không cần thuê motion designer."},
+  "WhiskeySockets/Baileys": {"vi": "Thư viện TypeScript kết nối WhatsApp Web.", "fit": "Trung bình", "why": "Tự động trả lời/chăm sóc khách qua WhatsApp; cần cẩn thận vì là API không chính thức."},
+  "wangrongding/wechat-bot": {"vi": "Bot AI cho Telegram, WhatsApp, Lark, WeChat, tự trả lời bằng ChatGPT/Claude…", "fit": "Trung bình", "why": "Chatbot CSKH hoặc bot nội bộ báo đơn; với thị trường US cân nhắc kênh khách thật sự dùng."},
+  "anhao/ai-pose-gallery-zh": {"vi": "Thư viện tham chiếu nhân vật và tư thế cho ComfyUI.", "fit": "Trung bình", "why": "Có tư thế mẫu để tạo ảnh model mặc áo/mockup bằng AI đồng nhất hơn."},
+  "jaisurya-dev-art/rigby2d": {"vi": "Trình làm hoạt hình 2D: tự rig file PSD, lip-sync theo audio, xuất video.", "fit": "Trung bình", "why": "Làm mascot nói chuyện cho video ads từ file PSD có sẵn."},
+  "hexgrad/kokoro": {"vi": "Mô hình đọc giọng nói (TTS) nhỏ gọn 82M tham số.", "fit": "Trung bình", "why": "Lồng tiếng voiceover tiếng Anh miễn phí, chạy trên máy cho video quảng cáo."},
+  "microsoft/playwright": {"vi": "Khung tự động hóa trình duyệt Chromium/Firefox/WebKit.", "fit": "Trung bình", "why": "Tự động kiểm tra checkout, chụp màn hình trang sản phẩm, cào dữ liệu đơn giản."},
+  "hacksider/Deep-Live-Cam": {"vi": "Ghép mặt thời gian thực và deepfake video từ một ảnh.", "fit": "Thấp", "why": "Dùng mặt người khác trong quảng cáo vi phạm chính sách Meta/TikTok và có rủi ro pháp lý; không khuyến nghị."},
+  "Jakubantalik/transitions.dev": {"vi": "Thư viện 66 hiệu ứng chuyển cảnh UI kèm skill cho agent.", "fit": "Trung bình", "why": "Thêm chuyển động cho landing page hoặc video dựng bằng code."},
+  "fastrepl/anarlog": {"vi": "Ứng dụng ghi chú cuộc họp bằng AI, chạy cục bộ, không cần bot.", "fit": "Thấp", "why": "Tiện cho họp nhóm nhưng không trực tiếp tạo doanh thu."},
+  "sickn33/agentic-awesome-skills": {"vi": "Kho hơn 4.000 skill dùng lại cho Claude Code, Codex, Cursor, Gemini CLI.", "fit": "Trung bình", "why": "Tìm skill có sẵn cho viết copy, SEO, phân tích quảng cáo thay vì tự viết."}
+ },
+ "picks": [
+  {"full_name": "Panniantong/Agent-Reach", "verdict": "Nên thử", "use_case": "Mỗi tuần cho agent quét Reddit, YouTube, Twitter quanh một ngách (ví dụ áo đội bóng NFL) để gom nỗi đau, câu nói của khách và góc quảng cáo mới.", "how": "Cài CLI theo README, chạy một lệnh tìm kiếm theo từ khóa ngách rồi cho Claude tóm tắt thành bảng insight."},
+  {"full_name": "heygen-com/hyperframes", "verdict": "Nên thử", "use_case": "Dựng template video quảng cáo 15–30 giây, thay ảnh sản phẩm, giá, hook để ra nhiều biến thể test.", "how": "Clone repo, mở bằng Claude Code, yêu cầu dựng một video sản phẩm từ ảnh mockup có sẵn rồi xuất MP4."},
+  {"full_name": "kalil0321/reverse-api-engineer", "verdict": "Đáng theo dõi", "use_case": "Theo dõi giá, mẫu mới và đánh giá của shop đối thủ một cách tự động.", "how": "Thử trên một trang đối thủ, kiểm tra robots.txt và điều khoản trước khi chạy định kỳ."},
+  {"full_name": "Leonxlnx/cinetic", "verdict": "Đáng theo dõi", "use_case": "Video ra mắt bộ sưu tập mới, banner động cho ads.", "how": "Xem các ví dụ trong repo, thử dựng một đoạn 10 giây cho một sản phẩm."},
+  {"full_name": "opendatalab/MinerU", "verdict": "Tham khảo", "use_case": "Chuyển catalog PDF, bảng size của xưởng in thành bảng tính để nhập sản phẩm hàng loạt.", "how": "Chạy thử trên một file catalog, kiểm tra bảng biểu có giữ đúng cột không."}
+ ]
+}
