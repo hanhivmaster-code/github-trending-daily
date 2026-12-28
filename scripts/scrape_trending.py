@@ -53,10 +53,13 @@ def num(s):
 
 def parse(page):
     repos = []
-    for rank, art in enumerate(re.findall(r'<article class="Box-row">(.*?)</article>', page, re.S), 1):
-        m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^"/]+/[^"/]+)"', art, re.S)
+    print(f"  <article> tags: {page.count('<article')}", file=sys.stderr)
+    arts = re.findall(r'<article\b[^>]*class="[^"]*Box-row[^"]*"[^>]*>(.*?)</article>', page, re.S)
+    for art in arts:
+        m = re.search(r'<h2\b.*?href="/([^"/?#]+/[^"/?#]+)"', art, re.S)
         if not m:
             continue
+        rank = len(repos) + 1
         full = m.group(1).strip()
         desc = re.search(r'<p class="col-9[^"]*"[^>]*>(.*?)</p>', art, re.S)
         lang = re.search(r'itemprop="programmingLanguage">([^<]*)<', art)
