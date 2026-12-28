@@ -95,9 +95,10 @@ def render(data, notes, seen):
 
     high = sum(1 for x in allr if info.get(x["full_name"], {}).get("fit") == "Cao")
     n_new = sum(1 for x in allr if x["full_name"] not in seen)
+    mx = max([x["stars_period"] for x in allr] + [1])
     top3 = "".join(
         f'<div class="bar"><span>{E(x["full_name"].split("/")[1])}</span>'
-        f'<i style="width:{x["stars_period"] / max(1, allr[0]["stars_period"] if allr else 1) * 100:.0f}%"></i>'
+        f'<i style="width:{x["stars_period"] / mx * 100:.0f}%"></i>'
         f'<b>+{x["stars_period"]:,}</b></div>' for x in sorted(allr, key=lambda r: -r["stars_period"])[:6])
     summary = f'<p class="sum">{E(notes["summary"])}</p>' if notes.get("summary") else ""
 
