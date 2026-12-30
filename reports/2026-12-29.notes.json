@@ -1,0 +1,358 @@
+{
+ "headline": "Skill vận hành YouTube, giọng đọc AI miễn phí và agent điều khiển After Effects",
+ "summary": "Phần lớn danh sách hôm nay vẫn là các repo của ngày 28 (Agent-Reach, hyperframes, MinerU…). Mới đáng chú ý cho ecom: bộ skill vận hành kênh YouTube với công thức hook, mô hình giọng đọc VoxCPM để làm voice-over, và MCP cho After Effects để tự động hóa dựng video. Còn lại chủ yếu là hạ tầng cho lập trình viên.",
+ "repos": {
+  "Thysrael/Horizon": {
+   "vi": "Radar tin tức cá nhân bằng AI: gom và lọc tin theo chủ đề bạn quan tâm.",
+   "fit": "Trung bình",
+   "why": "Theo dõi tin ngành, đối thủ, xu hướng sản phẩm mỗi sáng mà không phải lướt nhiều nguồn."
+  },
+  "0x0funky/agent-sprite-forge": {
+   "vi": "Bộ skill cho agent vẽ nhân vật, bản đồ 2D và cả game chơi trên trình duyệt.",
+   "fit": "Thấp",
+   "why": "Chủ yếu cho game; có thể tham khảo làm mascot pixel nhưng không phải nhu cầu chính."
+  },
+  "Panniantong/Agent-Reach": {
+   "vi": "Cho AI agent đọc và tìm kiếm Twitter, Reddit, YouTube, Xiaohongshu… qua một CLI, không tốn phí API.",
+   "fit": "Cao",
+   "why": "Nghiên cứu thị trường: gom bình luận khách hàng, ý tưởng sản phẩm, góc quảng cáo đang chạy trên mạng xã hội."
+  },
+  "sergebulaev/linkedin-skills": {
+   "vi": "12 skill cho Claude Code/Codex viết bài và bình luận LinkedIn nghe tự nhiên.",
+   "fit": "Thấp",
+   "why": "Hợp B2B; bán lẻ online tại thị trường US ít dùng LinkedIn để ra đơn."
+  },
+  "google/or-tools": {
+   "vi": "Bộ công cụ tối ưu hóa của Google (lập lịch, định tuyến, xếp hàng).",
+   "fit": "Thấp",
+   "why": "Chỉ cần khi tối ưu kho vận/đơn hàng quy mô lớn và có lập trình viên."
+  },
+  "opendatalab/MinerU": {
+   "vi": "Chuyển PDF, file Office phức tạp thành Markdown/JSON cho AI xử lý.",
+   "fit": "Trung bình",
+   "why": "Đọc catalog, bảng giá, bảng size của nhà cung cấp/xưởng in thành dữ liệu để nhập hàng loạt."
+  },
+  "google-gemini/demolab": {
+   "vi": "Prompt, skill và script Google dùng để làm các demo của Gemini.",
+   "fit": "Thấp",
+   "why": "Tài liệu tham khảo cách viết prompt; không dùng trực tiếp cho bán hàng."
+  },
+  "openai/whisper": {
+   "vi": "Mô hình nhận dạng giọng nói của OpenAI, chạy được trên máy.",
+   "fit": "Trung bình",
+   "why": "Tách phụ đề từ video UGC/quảng cáo đối thủ để phân tích kịch bản và gắn caption."
+  },
+  "yushui2022/Moltskin-Browser": {
+   "vi": "Trình duyệt giả vân tay (anti-detect) nhiều profile cho AI agent.",
+   "fit": "Thấp",
+   "why": "Dùng để chạy nhiều tài khoản quảng cáo/sàn dễ vi phạm chính sách nền tảng và bị khóa; không khuyến nghị."
+  },
+  "HeyPuter/everything": {
+   "vi": "Dự án viết lại và mở mã nguồn nhiều phần mềm phổ biến từ đầu.",
+   "fit": "Thấp",
+   "why": "Thuần kỹ thuật, chưa có ứng dụng cho ecom."
+  },
+  "agegr/pi-web": {
+   "vi": "Giao diện web cho coding agent pi.",
+   "fit": "Thấp",
+   "why": "Công cụ cho lập trình viên."
+  },
+  "lusor-ai/lusor": {
+   "vi": "Thuê iPhone/Android thật trên cloud để agent điều khiển hàng loạt.",
+   "fit": "Thấp",
+   "why": "Có thể dùng để kiểm thử app/trang trên điện thoại thật, nhưng chi phí và độ phức tạp cao."
+  },
+  "NVIDIA/warp": {
+   "vi": "Framework Python mô phỏng và học máy tăng tốc bằng GPU.",
+   "fit": "Thấp",
+   "why": "Nghiên cứu kỹ thuật, không liên quan ecom."
+  },
+  "kalil0321/reverse-api-engineer": {
+   "vi": "Biến bất kỳ website nào thành API client có kiểu, làm cùng Claude Code/Codex.",
+   "fit": "Cao",
+   "why": "Lấy dữ liệu sản phẩm, giá, đánh giá từ các shop/sàn để theo dõi đối thủ; nhớ tôn trọng điều khoản của trang."
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+   "vi": "Skill AI cung cấp kiến thức thiết kế UI/UX chuyên nghiệp.",
+   "fit": "Trung bình",
+   "why": "Giúp agent dựng landing page, trang sản phẩm trông chuyên nghiệp hơn."
+  },
+  "heygen-com/hyperframes": {
+   "vi": "Trình dựng video AI mã nguồn mở của HeyGen: viết HTML, xuất MP4, điều khiển bằng Claude Code.",
+   "fit": "Cao",
+   "why": "Dựng hàng loạt video quảng cáo sản phẩm từ template, đổi sản phẩm/giá/hook nhanh để test."
+  },
+  "Leonxlnx/cinetic": {
+   "vi": "Làm phim ra mắt sản phẩm và motion design bằng code, do coding agent đạo diễn.",
+   "fit": "Cao",
+   "why": "Video giới thiệu sản phẩm, banner động cho ads mà không cần thuê motion designer."
+  },
+  "WhiskeySockets/Baileys": {
+   "vi": "Thư viện TypeScript kết nối WhatsApp Web.",
+   "fit": "Trung bình",
+   "why": "Tự động trả lời/chăm sóc khách qua WhatsApp; cần cẩn thận vì là API không chính thức."
+  },
+  "wangrongding/wechat-bot": {
+   "vi": "Bot AI cho Telegram, WhatsApp, Lark, WeChat, tự trả lời bằng ChatGPT/Claude…",
+   "fit": "Trung bình",
+   "why": "Chatbot CSKH hoặc bot nội bộ báo đơn; với thị trường US cân nhắc kênh khách thật sự dùng."
+  },
+  "anhao/ai-pose-gallery-zh": {
+   "vi": "Thư viện tham chiếu nhân vật và tư thế cho ComfyUI.",
+   "fit": "Trung bình",
+   "why": "Có tư thế mẫu để tạo ảnh model mặc áo/mockup bằng AI đồng nhất hơn."
+  },
+  "jaisurya-dev-art/rigby2d": {
+   "vi": "Trình làm hoạt hình 2D: tự rig file PSD, lip-sync theo audio, xuất video.",
+   "fit": "Trung bình",
+   "why": "Làm mascot nói chuyện cho video ads từ file PSD có sẵn."
+  },
+  "hexgrad/kokoro": {
+   "vi": "Mô hình đọc giọng nói (TTS) nhỏ gọn 82M tham số.",
+   "fit": "Trung bình",
+   "why": "Lồng tiếng voiceover tiếng Anh miễn phí, chạy trên máy cho video quảng cáo."
+  },
+  "microsoft/playwright": {
+   "vi": "Khung tự động hóa trình duyệt Chromium/Firefox/WebKit.",
+   "fit": "Trung bình",
+   "why": "Tự động kiểm tra checkout, chụp màn hình trang sản phẩm, cào dữ liệu đơn giản."
+  },
+  "hacksider/Deep-Live-Cam": {
+   "vi": "Ghép mặt thời gian thực và deepfake video từ một ảnh.",
+   "fit": "Thấp",
+   "why": "Dùng mặt người khác trong quảng cáo vi phạm chính sách Meta/TikTok và có rủi ro pháp lý; không khuyến nghị."
+  },
+  "Jakubantalik/transitions.dev": {
+   "vi": "Thư viện 66 hiệu ứng chuyển cảnh UI kèm skill cho agent.",
+   "fit": "Trung bình",
+   "why": "Thêm chuyển động cho landing page hoặc video dựng bằng code."
+  },
+  "fastrepl/anarlog": {
+   "vi": "Ứng dụng ghi chú cuộc họp bằng AI, chạy cục bộ, không cần bot.",
+   "fit": "Thấp",
+   "why": "Tiện cho họp nhóm nhưng không trực tiếp tạo doanh thu."
+  },
+  "sickn33/agentic-awesome-skills": {
+   "vi": "Kho hơn 4.000 skill dùng lại cho Claude Code, Codex, Cursor, Gemini CLI.",
+   "fit": "Trung bình",
+   "why": "Tìm skill có sẵn cho viết copy, SEO, phân tích quảng cáo thay vì tự viết."
+  },
+  "thisnick/agent-wechat": {
+   "vi": "Client WeChat mã nguồn mở cho desktop, CLI và AI agent.",
+   "fit": "Thấp",
+   "why": "Chỉ hữu ích nếu bán cho khách hoặc làm việc với xưởng Trung Quốc qua WeChat."
+  },
+  "BitterSecurity/Decepticon": {
+   "vi": "Agent tự động tấn công thử (red team) để kiểm tra bảo mật.",
+   "fit": "Thấp",
+   "why": "Công cụ bảo mật chuyên sâu, không phục vụ bán hàng."
+  },
+  "Jakeschincariol/youtube-agent-skill": {
+   "vi": "11 skill cho Claude vận hành kênh YouTube: kịch bản theo 21 công thức hook, tiêu đề, thumbnail.",
+   "fit": "Cao",
+   "why": "Công thức hook và tiêu đề áp dụng được cho video ads và kênh YouTube/Shorts của shop."
+  },
+  "goldmansachs/gs-quant": {
+   "vi": "Bộ công cụ Python phân tích tài chính định lượng của Goldman Sachs.",
+   "fit": "Thấp",
+   "why": "Cho dân tài chính, không liên quan ecom."
+  },
+  "SimplifyJobs/Summer2027-Internships": {
+   "vi": "Danh sách việc thực tập ngành phần mềm hè 2027.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "DenisSergeevitch/ex-ussr-kinship-research": {
+   "vi": "Skill cho agent tra cứu gia phả từ hồ sơ Liên Xô cũ.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "OpenBMB/VoxCPM": {
+   "vi": "Mô hình chuyển chữ thành giọng nói đa ngôn ngữ, thiết kế và nhân bản giọng.",
+   "fit": "Trung bình",
+   "why": "Làm voice-over cho video ads miễn phí; cần kiểm tra chất lượng tiếng Anh Mỹ."
+  },
+  "thesysdev/openui": {
+   "vi": "Chuẩn mở để AI sinh giao diện người dùng.",
+   "fit": "Thấp",
+   "why": "Cho lập trình viên làm app."
+  },
+  "HeyPuter/puter": {
+   "vi": "Hệ điều hành chạy trên trình duyệt, tự host được.",
+   "fit": "Thấp",
+   "why": "Hạ tầng, không phục vụ bán hàng."
+  },
+  "tashfeenahmed/freellmapi": {
+   "vi": "Gom 87 nhà cung cấp LLM miễn phí sau một endpoint.",
+   "fit": "Trung bình",
+   "why": "Giảm chi phí khi chạy AI viết mô tả sản phẩm số lượng lớn; chất lượng và độ ổn định không đảm bảo."
+  },
+  "iptv-org/iptv": {
+   "vi": "Danh sách kênh IPTV công khai toàn cầu.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "Marker-Inc-Korea/AutoRAG": {
+   "vi": "Tìm kiếm thông minh trên file, email, chat của bạn ngay trên máy.",
+   "fit": "Thấp",
+   "why": "Hữu ích cho quản lý tài liệu cá nhân, ít liên quan bán hàng."
+  },
+  "garrytan/gbrain": {
+   "vi": "Bộ 'bộ não' cấu hình sẵn cho agent OpenClaw/Hermes của Garry Tan.",
+   "fit": "Thấp",
+   "why": "Cho người đã dùng các agent này."
+  },
+  "anthropics/claude-code-action": {
+   "vi": "GitHub Action chạy Claude Code trên PR và issue.",
+   "fit": "Thấp",
+   "why": "Cho đội lập trình."
+  },
+  "ruvnet/ruflo": {
+   "vi": "Khung điều phối nhiều agent cùng làm việc.",
+   "fit": "Thấp",
+   "why": "Kỹ thuật, chưa cần cho ecom nhỏ."
+  },
+  "Companion-Inc/feynman": {
+   "vi": "Agent nghiên cứu mã nguồn mở.",
+   "fit": "Trung bình",
+   "why": "Có thể dùng nghiên cứu thị trường, đối thủ; trùng vai trò với Claude."
+  },
+  "Hacker-Valley-Media/Interceptor": {
+   "vi": "CLI/MCP cho agent điều khiển trình duyệt đã đăng nhập và app macOS.",
+   "fit": "Trung bình",
+   "why": "Tự động thao tác trên Seller Center, Shopify admin; cẩn thận rủi ro tài khoản."
+  },
+  "Bennettxai/FounderOS": {
+   "vi": "Trung tâm điều hành công ty một người với các 'phòng ban' AI.",
+   "fit": "Trung bình",
+   "why": "Ý tưởng hay cho chủ shop một mình; cần thử xem có thực dụng không."
+  },
+  "meta/astryx": {
+   "vi": "Design system mã nguồn mở của Meta, sẵn cho agent.",
+   "fit": "Thấp",
+   "why": "Cho người làm web/app."
+  },
+  "rahilp/second-brain-cloudflare": {
+   "vi": "Lớp bộ nhớ chung cho mọi công cụ AI, tự host trên Cloudflare.",
+   "fit": "Thấp",
+   "why": "Kỹ thuật, lợi ích gián tiếp."
+  },
+  "croffasia/itsaplan": {
+   "vi": "Công cụ quản lý dự án tự host thay Linear.",
+   "fit": "Thấp",
+   "why": "Không cần cho shop nhỏ."
+  },
+  "supermosh/supermosh.github.io": {
+   "vi": "Hiệu ứng datamosh video ngay trên trình duyệt.",
+   "fit": "Trung bình",
+   "why": "Tạo hiệu ứng glitch bắt mắt cho video ads, miễn phí."
+  },
+  "Duskriver/dsh-opencode-go": {
+   "vi": "Plugin cho người dùng opencode-go.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "serhii-londar/open-source-mac-os-apps": {
+   "vi": "Danh sách app mã nguồn mở cho macOS.",
+   "fit": "Thấp",
+   "why": "Tham khảo chung."
+  },
+  "DaxPerera/after-effects-mcp": {
+   "vi": "Cho AI điều khiển Adobe After Effects qua MCP.",
+   "fit": "Trung bình",
+   "why": "Tự động dựng video ads trong After Effects nếu đội đã dùng AE."
+  },
+  "sugarlabs/musicblocks": {
+   "vi": "Phần mềm học nhạc bằng khối lập trình.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "ulsklyc/yuvomi": {
+   "vi": "Ứng dụng kế hoạch gia đình tự host.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "MagicMirrorOrg/MagicMirror": {
+   "vi": "Nền tảng gương thông minh mã nguồn mở.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "pmndrs/postprocessing": {
+   "vi": "Thư viện hiệu ứng hậu kỳ cho three.js.",
+   "fit": "Thấp",
+   "why": "Cho lập trình viên 3D web."
+  },
+  "google/GNM": {
+   "vi": "Mô hình đầu người tham số và bộ nhận diện của Google.",
+   "fit": "Thấp",
+   "why": "Nghiên cứu, chưa ứng dụng trực tiếp."
+  },
+  "deepseek-ai/3FS": {
+   "vi": "Hệ thống file phân tán cho huấn luyện AI.",
+   "fit": "Thấp",
+   "why": "Hạ tầng."
+  },
+  "openhackai/OpenHack": {
+   "vi": "Khung kiểm thử xâm nhập mã nguồn mở.",
+   "fit": "Thấp",
+   "why": "Bảo mật chuyên sâu."
+  },
+  "HKUDS/Vibe-Trading": {
+   "vi": "Agent giao dịch tài chính cá nhân.",
+   "fit": "Thấp",
+   "why": "Không liên quan bán hàng."
+  },
+  "mlflow/mlflow": {
+   "vi": "Nền tảng quản lý mô hình ML và agent.",
+   "fit": "Thấp",
+   "why": "Cho đội kỹ thuật AI."
+  },
+  "NVIDIA/garak": {
+   "vi": "Công cụ quét lỗ hổng LLM.",
+   "fit": "Thấp",
+   "why": "Bảo mật AI."
+  },
+  "Gamer92000/echo-dot-assist": {
+   "vi": "Biến Echo Dot thành loa trợ lý Home Assistant chạy local.",
+   "fit": "Thấp",
+   "why": "Không liên quan."
+  },
+  "Ray-lea/Argus": {
+   "vi": "Trình quản lý tác vụ hiện đại cho Windows.",
+   "fit": "Thấp",
+   "why": "Tiện ích máy tính."
+  }
+ },
+ "picks": [
+  {
+   "full_name": "Jakeschincariol/youtube-agent-skill",
+   "verdict": "Nên thử",
+   "use_case": "Dùng 21 công thức hook và bộ chấm điểm tiêu đề để viết mở đầu video ads và Shorts.",
+   "how": "Cài skill vào Claude Code, đưa sản phẩm và tệp khách, yêu cầu 10 hook có điểm rồi chọn 3 hook để test."
+  },
+  {
+   "full_name": "OpenBMB/VoxCPM",
+   "verdict": "Đáng theo dõi",
+   "use_case": "Voice-over tiếng Anh cho video ads không tốn phí ElevenLabs.",
+   "how": "Chạy demo với một đoạn script 15 giây, so sánh độ tự nhiên với giọng đang dùng."
+  },
+  {
+   "full_name": "DaxPerera/after-effects-mcp",
+   "verdict": "Đáng theo dõi",
+   "use_case": "Cho Claude thay chữ, ảnh, màu trong template After Effects để ra nhiều biến thể ads.",
+   "how": "Chỉ đáng thử nếu đội đã có template AE; cài MCP và thử đổi text một composition."
+  },
+  {
+   "full_name": "Panniantong/Agent-Reach",
+   "verdict": "Nên thử",
+   "use_case": "Đã cài trên máy: dùng skill reddit-research để quét insight khách hàng theo ngách.",
+   "how": "Chạy skill reddit-research với chủ đề sản phẩm đang bán."
+  },
+  {
+   "full_name": "supermosh/supermosh.github.io",
+   "verdict": "Tham khảo",
+   "use_case": "Hiệu ứng glitch cho đoạn mở đầu video ads để giữ chân người xem.",
+   "how": "Mở trang web, kéo một clip sản phẩm vào và xuất thử."
+  }
+ ]
+}
